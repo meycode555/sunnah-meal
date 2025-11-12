@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sunnah Meal v2 - Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🍯 Sunnah Meal Planner</h1>
+    <nav>
+      <button id="tabSearch" class="tab active">Search Recipes</button>
+      <button id="tabPlan" class="tab">Weekly Plan</button>
+      <button id="tabAbout" class="tab">About Sunnah Foods</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="searchSection" class="section">
+      <h2>Find Sunnah-Based Recipes</h2>
+
+      <div class="controls">
+        <input type="text" id="ingredientInput" placeholder="Enter sunnah ingredient (e.g. dates, honey, milk, olive)">
+        <button id="searchBtn">Search</button>
+        <select id="filterSelect" title="Filter results">
+          <option value="">-- Filter --</option>
+          <option value="vegetarian">Vegetarian</option>
+          <option value="vegan">Vegan</option>
+          <option value="gluten free">Gluten Free</option>
+        </select>
+      </div>
+
+      <div id="loading" class="loading" style="display:none;">Loading recipes…</div>
+      <div id="recipesContainer" class="recipes-container"></div>
+    </section>
+
+    <section id="planSection" class="section" style="display:none;">
+      <h2>🍽️ Weekly Meal Plan</h2>
+      <div class="plan-controls">
+        <button id="clearPlanBtn" class="danger">Clear All Meals</button>
+        <button id="exportBtn">Export Plan (JSON)</button>
+        <input type="file" id="importFile" style="display:none;">
+        <button id="importBtn">Import Plan</button>
+      </div>
+
+      <div id="mealPlan" class="meal-plan"></div>
+    </section>
+
+    <section id="aboutSection" class="section" style="display:none;">
+      <h2>🍃 About Sunnah Foods</h2>
+      <p>
+        Sunnah foods are those recommended and consumed by Prophet Muhammad ﷺ.
+        Common sunnah foods include <b>dates, honey, milk, olive, barley,</b> and <b>pomegranate</b>.
+        They are valued for both spiritual and health benefits.
+      </p>
+      <ul>
+        <li><b>Dates:</b> High energy, fiber, and nutrients.</li>
+        <li><b>Honey:</b> Natural healer, antibacterial properties.</li>
+        <li><b>Milk:</b> Good source of calcium and protein.</li>
+        <li><b>Olive:</b> Supports heart health and healthy fats.</li>
+        <li><b>Barley:</b> Good for digestion and cholesterol control.
+      </ul>
+      <p>Use the Search tab to find recipes by ingredient and add them to your weekly plan.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Prototype • Powered by Spoonacular API • (For assignment use)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
